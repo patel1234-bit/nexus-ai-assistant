@@ -1,0 +1,20 @@
+assistant:
+  name: "NEXUS"
+  user_name: "Ved"
+  wake_word: "nexus"
+
+llm:
+  provider: "ollama"  # ollama or fallback
+  base_url: "http://localhost:11434"
+  model: "llama3:latest"
+  temperature: 0.7
+
+audio:
+  enabled: false
+  stt_engine: "whisper"  # whisper, google, mock
+  tts_engine: "piper"    # piper, pyttsx3, system
+
+tools:
+  enable_system_stats: true
+  enable_notes: true
+  enable_calculator: true
